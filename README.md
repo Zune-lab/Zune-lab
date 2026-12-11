@@ -1,6 +1,6 @@
 <img src="assets/saigon-v3.svg" width="100%" alt="Zune, web developer, Saigon pixel art" />
 
-<img src="assets/dialog-en.svg" width="100%" alt="Hi there! I’m Vuong Nguyen. I love pixel art and tiny things that are fun to click." />
+<img src="assets/dialog-v2.svg" width="100%" alt="Hi there! I’m Vuong Nguyen. I love pixel art and tiny things that are fun to click." />
 
 <p align="center">
   <a href="https://zune-lab.github.io/zune-portfolio/"><img src="assets/b-portfolio.svg" height="38" alt="Portfolio" /></a>
@@ -25,6 +25,12 @@
 <img src="assets/h-items.svg" height="32" alt="Inventory" />
 
 <img src="assets/inventory.svg" width="100%" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, Tailwind, Figma" />
+
+<img src="assets/h-playing.svg" height="32" alt="Now playing" />
+
+<p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31corqbaotlqm3jydd3d24xcfiiy&cover_image=true&theme=default&show_offline=false&background_color=1b1c3a&bar_color=f2a65a" alt="What I’m listening to on Spotify" /></a>
+</p>
 
 <img src="assets/h-xp.svg" height="32" alt="Contribution map" />
 
