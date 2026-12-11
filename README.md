@@ -1,4 +1,4 @@
-<img src="assets/saigon-v4.svg" width="100%" alt="Zune, web developer, Saigon pixel art" />
+<img src="assets/saigon-v5.svg" width="100%" alt="Zune, web developer, Saigon pixel art" />
 
 <img src="assets/dialog-v2.svg" width="100%" alt="Hi there! I’m Vuong Nguyen. I love pixel art and tiny things that are fun to click." />
 
@@ -46,4 +46,4 @@
 <img width="180" src="https://img.vietqr.io/image/VCB-1051099269-compact2.png?accountName=NGUYEN%20HAI%20VUONG&addInfo=Support%20Zune%20Lab" alt="VietQR code" />
 </details>
 
-<img src="assets/footer.svg" width="100%" alt="Thanks for visiting. See you around!" />
+<img src="assets/footer-v2.svg" width="100%" alt="Thanks for visiting. See you around!" />
