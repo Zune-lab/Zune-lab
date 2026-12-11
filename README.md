@@ -45,3 +45,5 @@
 <br />
 <img width="180" src="https://img.vietqr.io/image/VCB-1051099269-compact2.png?accountName=NGUYEN%20HAI%20VUONG&addInfo=Support%20Zune%20Lab" alt="VietQR code" />
 </details>
+
+<img src="assets/footer.svg" width="100%" alt="Thanks for visiting. See you around!" />
