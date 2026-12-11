@@ -1,12 +1,4 @@
-<img src="assets/zune.png" width="190" align="right" alt="Chân dung pixel của Zune">
-
-### Chào, mình là Vương (Zune)
-
-Mình làm web, frontend lẫn backend. Hay làm mấy thứ nhỏ để bấm vào nghịch.
-
-[Portfolio](https://zune-lab.github.io/zune-portfolio/) | [Facebook](https://www.facebook.com/zuongnguyn06) | [Instagram](https://www.instagram.com/zun.nguyn/) | [X](https://x.com/Zunne06) | [Discord](https://discord.com/users/1537980605940105331)
-
-<br clear="right">
+Mọi thứ về mình ở đây: **[web Zune](https://zune-lab.github.io/zune-portfolio/)**
 
 ### [Hẻm Beat](https://github.com/Zune-lab/hem-beat)
 
