@@ -1,20 +1,8 @@
-<img src="assets/header.svg" width="100%" alt="Nguyễn Hải Vương, web developer frontend và backend">
+<a href="https://github.com/Zune-lab/cursor"><img src="assets/swarm.gif" width="100%" alt="Nguyễn Hải Vương. Mình làm web. chillax guys. Đàn con trỏ Swarm Cursors đang dựng trang."></a>
 
-Mình là **Zune**. Mình thích làm những sản phẩm web nhỏ, có tương tác rõ ràng và có một chút khác thường. Hiện mình đang viết TypeScript và React nhiều nhất cho các dự án cá nhân.
+- [Clippy Bot](https://github.com/Zune-lab/clippy-bot): nhắn "2 ngày nữa họp", nó tự ghi lịch
+- [Swarm Cursors](https://github.com/Zune-lab/cursor): cái đang chạy ở trên
+- [Hẻm Beat](https://github.com/Zune-lab/hem-beat): phối nhạc bằng âm thanh xóm Việt
+- [zune.dev](https://zune-lab.github.io/zune-portfolio/): portfolio gõ lệnh được
 
-[Portfolio](https://zune-lab.github.io/zune-portfolio/) &nbsp;&nbsp; [Facebook](https://www.facebook.com/zuongnguyn06) &nbsp;&nbsp; [Instagram](https://www.instagram.com/zun.nguyn/) &nbsp;&nbsp; [X](https://x.com/Zunne06) &nbsp;&nbsp; [Discord](https://discord.com/users/1537980605940105331)
-
-### Dự án chọn lọc
-
-<p align="center">
-<a href="https://github.com/Zune-lab/clippy-bot"><img src="assets/clippy-bot.svg" width="49%" alt="Clippy Bot: trợ lý desktop hiểu tiếng Việt"></a>
-<a href="https://github.com/Zune-lab/cursor"><img src="assets/swarm-cursors.svg" width="49%" alt="Swarm Cursors: đàn con trỏ dựng lại trang web"></a>
-<a href="https://github.com/Zune-lab/hem-beat"><img src="assets/hem-beat.svg" width="49%" alt="Hẻm Beat: game phối nhạc âm thanh xóm Việt"></a>
-<a href="https://github.com/Zune-lab/zune-portfolio"><img src="assets/portfolio.svg" width="49%" alt="zune.dev: portfolio kiểu terminal"></a>
-</p>
-
-### Công cụ
-
-**Frontend:** TypeScript, JavaScript, React, Next.js, Tailwind CSS<br>
-**Backend:** Node.js<br>
-**Thiết kế:** Figma
+[facebook](https://www.facebook.com/zuongnguyn06), [instagram](https://www.instagram.com/zun.nguyn/), [x](https://x.com/Zunne06), [discord](https://discord.com/users/1537980605940105331)
