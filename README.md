@@ -1,6 +1,6 @@
-<img src="assets/saigon-v2.svg" width="100%" alt="Zune, web developer, Sài Gòn pixel art" />
+<img src="assets/saigon-v3.svg" width="100%" alt="Zune, web developer, Saigon pixel art" />
 
-<img src="assets/dialog.svg" width="100%" alt="Xin chào! Mình là Nguyễn Hải Vương. Mình thích pixel art và những thứ nhỏ mà bấm vào thấy vui." />
+<img src="assets/dialog-en.svg" width="100%" alt="Hi there! I’m Vuong Nguyen. I love pixel art and tiny things that are fun to click." />
 
 <p align="center">
   <a href="https://zune-lab.github.io/zune-portfolio/"><img src="assets/b-portfolio.svg" height="38" alt="Portfolio" /></a>
@@ -12,10 +12,10 @@
 <img src="assets/h-quests.svg" height="32" alt="Projects" />
 
 <p align="center">
-  <a href="https://github.com/Zune-lab/clippy-bot"><img src="assets/clippy.svg" width="49%" alt="Clippy Bot: trợ lý lịch trên desktop" /></a>
-  <a href="https://github.com/Zune-lab/hem-beat"><img src="assets/hembeat.svg" width="49%" alt="Hẻm Beat: game phối nhạc" /></a>
-  <a href="https://github.com/Zune-lab/cursor"><img src="assets/cursors.svg" width="49%" alt="Swarm Cursors: hiệu ứng con trỏ" /></a>
-  <a href="https://github.com/Zune-lab/zune-portfolio"><img src="assets/portfolio.svg" width="49%" alt="zune.dev: portfolio" /></a>
+  <a href="https://github.com/Zune-lab/clippy-bot"><img src="assets/clippy-en.svg" width="49%" alt="Clippy Bot: desktop calendar assistant" /></a>
+  <a href="https://github.com/Zune-lab/hem-beat"><img src="assets/hembeat-en.svg" width="49%" alt="Hem Beat: beat-making game" /></a>
+  <a href="https://github.com/Zune-lab/cursor"><img src="assets/cursors-en.svg" width="49%" alt="Swarm Cursors: cursor effect" /></a>
+  <a href="https://github.com/Zune-lab/zune-portfolio"><img src="assets/portfolio-en.svg" width="49%" alt="zune.dev: portfolio" /></a>
 </p>
 
 <img src="assets/h-items.svg" height="32" alt="Inventory" />
@@ -27,7 +27,7 @@
 <a href="https://ko-fi.com/TEN_BAN_DAT"><img src="assets/kofi.svg" height="44" alt="Ko-fi" /></a>
 
 <details>
-<summary>Chuyển khoản qua VietQR</summary>
+<summary>Bank transfer via VietQR</summary>
 <br />
-<img width="180" src="https://img.vietqr.io/image/VCB-1051099269-compact2.png?accountName=NGUYEN%20HAI%20VUONG&addInfo=Support%20Zune%20Lab" alt="Mã VietQR" />
+<img width="180" src="https://img.vietqr.io/image/VCB-1051099269-compact2.png?accountName=NGUYEN%20HAI%20VUONG&addInfo=Support%20Zune%20Lab" alt="VietQR code" />
 </details>
