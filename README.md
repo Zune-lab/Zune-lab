@@ -1,56 +1,78 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=6C72B1&height=220&section=header&text=Xin%20Ch%C3%A0o%20%2F%20Hello%20%2F%20Bonjour%20%2F%20Hallo%20%2F%20Hola%2C%20I'm%20Vuong%20👋&fontSize=28&fontColor=ffffff&animation=fadeIn&fontAlignY=35)
-
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Web+Developer+%F0%9F%92%BB;Frontend+%26+Backend;Lu%C3%B4n+h%E1%BB%8Dc+h%E1%BB%8Fi+m%E1%BB%97i+ng%C3%A0y;&font=Fira+Code&center=true&width=440&height=45&color=6C72B1&vCenter=true&size=22)](https://git.io/typing-svg)
-
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.com/users/1537980605940105331)
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/zuongnguyn06)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/zun.nguyn/)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2325D366.svg?logo=whatsapp&logoColor=white)](https://wa.me/84909840611)
-[![X](https://img.shields.io/badge/X-%23000000.svg?logo=X&logoColor=white)](https://x.com/Zunne06)
-[![Zalo](https://img.shields.io/badge/Zalo-0068FF.svg?logo=zalo&logoColor=white)](https://zalo.me/84909840611)
-
-## 🟣 Discord Status
-[![Discord Presence](https://lanyard-profile-readme.vercel.app/api/1537980605940105331?theme=dark&bg=0d1117&borderRadius=10px&idleMessage=Đang%20offline...)](https://discord.com/users/1537980605940105331)
-
-## 💻 Tech Stack:
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,nextjs,tailwind,figma&theme=dark)](https://skillicons.dev)
-
-## 📊 GitHub Stats:
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Zune-lab&show_icons=true&hide_border=true&bg_color=0D1117&title_color=6C72B1&icon_color=6C72B1&text_color=c9d1d9" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zune-lab&layout=compact&hide_border=true&bg_color=0D1117&title_color=6C72B1&text_color=c9d1d9" />
+  <img src="assets/banner.svg" width="100%" alt="Vương (Zune), web developer thích làm mấy thứ nhỏ và kỳ lạ">
+</p>
+
+Chào, mình là **Vương**, hay gọi là **Zune**. Mình làm web cả frontend lẫn backend, thích biến mấy ý tưởng vui vui thành thứ bấm vào chơi được. <samp>chillax guys.</samp>
+
+<p align="center">
+  <a href="https://zune-lab.github.io/zune-portfolio/"><img src="https://img.shields.io/badge/Xem_portfolio-FFD400?style=for-the-badge" alt="Xem portfolio"></a>
+</p>
+
+## Đang có gì trong lab
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Zune-lab/clippy-bot">Clippy Bot</a></h3>
+Thú cưng pixel trên desktop, nhắn "2 ngày nữa họp" là nó tự ghi lịch.<br><sub>TypeScript, Electron</sub>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Zune-lab/cursor">Swarm Cursors</a></h3>
+Xóa trắng trang web rồi cho cả đàn con trỏ dựng lại ngay trước mắt.<br><sub>TypeScript, không dependency</sub>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<h3><a href="https://github.com/Zune-lab/hem-beat">Hẻm Beat</a></h3>
+Game tạo nhạc với âm thanh xóm Việt Nam, vẽ theo phong cách tranh Đông Hồ.<br><sub>React, Web Audio, three.js</sub>
+</td>
+<td valign="top">
+<h3><a href="https://github.com/Zune-lab/zune-portfolio">zune.dev</a></h3>
+Portfolio kiểu terminal, gõ lệnh được. <a href="https://zune-lab.github.io/zune-portfolio/">Xem live</a><br><sub>React, Tailwind</sub>
+</td>
+</tr>
+</table>
+
+## Đồ nghề
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=FFD400" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS-000000?style=for-the-badge&logo=css&logoColor=FFD400" alt="CSS">
+  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=FFD400" alt="JavaScript">
+  <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=FFD400" alt="TypeScript">
+  <img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=FFD400" alt="React">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=FFD400" alt="Next.js">
+  <img src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=FFD400" alt="Node.js">
+  <img src="https://img.shields.io/badge/Tailwind-000000?style=for-the-badge&logo=tailwindcss&logoColor=FFD400" alt="Tailwind">
+  <img src="https://img.shields.io/badge/Figma-000000?style=for-the-badge&logo=figma&logoColor=FFD400" alt="Figma">
+</p>
+
+## Ngay lúc này
+
+<p align="center">
+  <a href="https://discord.com/users/1537980605940105331"><img width="49%" src="https://lanyard-profile-readme.vercel.app/api/1537980605940105331?theme=dark&bg=000000&borderRadius=10px&idleMessage=%C4%90ang%20offline..." alt="Trạng thái Discord của Zune"></a>
+  <a href="https://github.com/kittinan/spotify-github-profile"><img width="35%" src="https://spotify-github-profile.kittinanx.com/api/view?uid=31corqbaotlqm3jydd3d24xcfiiy&cover_image=true&theme=default&show_offline=false&background_color=000000&interchange=false&bar_color=FFD400&bar_color_cover=false" alt="Bài đang nghe trên Spotify"></a>
 </p>
 
 <p align="center">
-  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=Zune-lab&hide_border=true&background=0D1117&ring=6C72B1&fire=6C72B1&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=6C72B1&sideLabels=c9d1d9&dates=8b8b9e" />
+  <img width="100%" src="https://raw.githubusercontent.com/Zune-lab/Zune-lab/output/github-contribution-grid-snake-dark.svg" alt="Con rắn ăn biểu đồ đóng góp">
 </p>
 
-## 📈 Activity Graph
+## Nói chuyện với mình
+
+<p>
+  <a href="https://discord.com/users/1537980605940105331"><img src="https://img.shields.io/badge/Discord-000000?style=for-the-badge&logo=discord&logoColor=FFD400" alt="Discord"></a>
+  <a href="https://www.facebook.com/zuongnguyn06"><img src="https://img.shields.io/badge/Facebook-000000?style=for-the-badge&logo=facebook&logoColor=FFD400" alt="Facebook"></a>
+  <a href="https://www.instagram.com/zun.nguyn/"><img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=FFD400" alt="Instagram"></a>
+  <a href="https://x.com/Zunne06"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=FFD400" alt="X"></a>
+  <a href="https://zalo.me/84909840611"><img src="https://img.shields.io/badge/Zalo-000000?style=for-the-badge&logo=zalo&logoColor=FFD400" alt="Zalo"></a>
+  <a href="https://wa.me/84909840611"><img src="https://img.shields.io/badge/WhatsApp-000000?style=for-the-badge&logo=whatsapp&logoColor=FFD400" alt="WhatsApp"></a>
+</p>
+
+<details>
+<summary>Mời mình ly cà phê ☕</summary>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Zune-lab&bg_color=0D1117&color=6C72B1&line=6C72B1&point=c9d1d9&area=true&hide_border=true" />
+  <img width="200" src="https://img.vietqr.io/image/VCB-1051099269-compact2.png?accountName=NGUYEN%20HAI%20VUONG&addInfo=Support%20Zune%20Lab" alt="Mã VietQR ủng hộ Zune Lab"><br>
+  <sub>Quét để chuyển khoản</sub>
 </p>
-
-## 🏆 GitHub Trophies
-![trophy](https://github-profile-trophy.vercel.app/?username=Zune-lab&theme=flat&no-frame=true&row=1&column=6)
-
-## 🐍 Contribution Snake
-![snake](https://raw.githubusercontent.com/Zune-lab/Zune-lab/output/github-contribution-grid-snake-dark.svg)
-
-## 🎧 Now Playing:
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31corqbaotlqm3jydd3d24xcfiiy&cover_image=true&theme=default&show_offline=false&background_color=0d1117&interchange=false&profanity=false&hide_remaster=false&bar_color=6C72B1&bar_color_cover=true)](https://github.com/kittinan/spotify-github-profile)
-
-## ☕ Support Me:
-<p align="center">
-  <a href='https://ko-fi.com/TEN_BAN_DAT' target='_blank'>
-    <img height='45' style='border:0px;height:45px;' src='https://storage.ko-fi.com/cdn/kofi2.png?v=3' border='0' alt='Buy Me a Coffee at ko-fi.com' />
-  </a>
-</p>
-
-<p align="center">
-  <img width="200" src="https://img.vietqr.io/image/VCB-1051099269-compact2.png?accountName=NGUYEN%20HAI%20VUONG&addInfo=Support%20Zune%20Lab" />
-  <br/>
-  <sub>Scan to donate via bank transfer 🇻🇳</sub>
-</p>
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=6C72B1&height=100&section=footer)
+</details>

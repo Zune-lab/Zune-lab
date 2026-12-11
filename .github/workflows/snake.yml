@@ -1,29 +1,19 @@
-name: Generate Snake
-
+name: snake
 on:
-  schedule:
-    - cron: "0 */6 * * *"
+  schedule: [{cron: "0 */12 * * *"}]
   workflow_dispatch:
-  push:
-    branches:
-      - main
-
+  push: {branches: [main]}
+permissions:
+  contents: write
 jobs:
-  generate:
-    permissions:
-      contents: write
+  snake:
     runs-on: ubuntu-latest
     steps:
-      - name: Generate snake game from GitHub contribution grid
-        uses: Platane/snk@v3
+      - uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: Zune-lab
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - name: Push output to output branch
-        uses: crazy-max/ghaction-github-pages@v4
+          github_user_name: ${{ github.repository_owner }}
+          outputs: dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#FF4D8D&color_dots=#161616,#4d4000,#807000,#c2a200,#FFD400
+      - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
