@@ -1,8 +1,10 @@
+<img src="assets/saigon.svg" width="100%" alt="Zune, Sài Gòn lúc chiều tối kiểu pixel art" />
+
 # Nguyễn Hải Vương
 
 **Web Developer** · Frontend & Backend · TP. Hồ Chí Minh
 
-Mình làm sản phẩm web và ứng dụng nhỏ, chú trọng trải nghiệm tương tác. Sinh viên Công nghệ thông tin, Trường Đại học Sài Gòn.
+Mình thích làm những thứ nhỏ mà bấm vào thấy vui. Sinh viên Công nghệ thông tin, Trường Đại học Sài Gòn.
 
 [Portfolio](https://zune-lab.github.io/zune-portfolio/) · [Facebook](https://www.facebook.com/zuongnguyn06) · [X](https://x.com/Zunne06) · [Zalo](https://zalo.me/84909840611)
 
