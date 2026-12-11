@@ -9,6 +9,10 @@
   <a href="https://zalo.me/84909840611"><img src="assets/b-zalo.svg" height="38" alt="Zalo" /></a>
 </p>
 
+<img src="assets/h-log.svg" height="32" alt="Quest log" />
+
+<img src="assets/questlog.svg" width="100%" alt="Studying IT at Saigon University. Building Clippy Bot. Tinkering with Web Audio and cursor swarms. Ask me about web apps, pixel art and music games." />
+
 <img src="assets/h-quests.svg" height="32" alt="Projects" />
 
 <p align="center">
@@ -21,6 +25,10 @@
 <img src="assets/h-items.svg" height="32" alt="Inventory" />
 
 <img src="assets/inventory.svg" width="100%" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, Tailwind, Figma" />
+
+<img src="assets/h-xp.svg" height="32" alt="Contribution map" />
+
+<img src="https://raw.githubusercontent.com/Zune-lab/Zune-lab/output/snake-pixel.svg" width="100%" alt="Snake eating my contribution graph" />
 
 <img src="assets/h-support.svg" height="32" alt="Support" />
 
