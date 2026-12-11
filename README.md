@@ -1,11 +1,15 @@
-<img src="assets/saigon.svg" width="100%" alt="Zune, web developer, Sài Gòn pixel art" />
+<img src="assets/saigon-v2.svg" width="100%" alt="Zune, web developer, Sài Gòn pixel art" />
 
-**Nguyễn Hải Vương** · TP. Hồ Chí Minh<br />
-Mình thích pixel art và những thứ nhỏ mà bấm vào thấy vui.
+<img src="assets/dialog.svg" width="100%" alt="Xin chào! Mình là Nguyễn Hải Vương. Mình thích pixel art và những thứ nhỏ mà bấm vào thấy vui." />
 
-[Portfolio](https://zune-lab.github.io/zune-portfolio/) · [Facebook](https://www.facebook.com/zuongnguyn06) · [X](https://x.com/Zunne06) · [Zalo](https://zalo.me/84909840611)
+<p align="center">
+  <a href="https://zune-lab.github.io/zune-portfolio/"><img src="assets/b-portfolio.svg" height="38" alt="Portfolio" /></a>
+  <a href="https://www.facebook.com/zuongnguyn06"><img src="assets/b-facebook.svg" height="38" alt="Facebook" /></a>
+  <a href="https://x.com/Zunne06"><img src="assets/b-x.svg" height="38" alt="X" /></a>
+  <a href="https://zalo.me/84909840611"><img src="assets/b-zalo.svg" height="38" alt="Zalo" /></a>
+</p>
 
-<img src="assets/h-quests.svg" height="30" alt="Projects" />
+<img src="assets/h-quests.svg" height="32" alt="Projects" />
 
 <p align="center">
   <a href="https://github.com/Zune-lab/clippy-bot"><img src="assets/clippy.svg" width="49%" alt="Clippy Bot: trợ lý lịch trên desktop" /></a>
@@ -14,11 +18,11 @@ Mình thích pixel art và những thứ nhỏ mà bấm vào thấy vui.
   <a href="https://github.com/Zune-lab/zune-portfolio"><img src="assets/portfolio.svg" width="49%" alt="zune.dev: portfolio" /></a>
 </p>
 
-<img src="assets/h-items.svg" height="30" alt="Inventory" />
+<img src="assets/h-items.svg" height="32" alt="Inventory" />
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,tailwind,figma&theme=dark" height="40" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, Tailwind, Figma" />
+<img src="assets/inventory.svg" width="100%" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, Tailwind, Figma" />
 
-<img src="assets/h-support.svg" height="30" alt="Support" />
+<img src="assets/h-support.svg" height="32" alt="Support" />
 
 <a href="https://ko-fi.com/TEN_BAN_DAT"><img src="assets/kofi.svg" height="44" alt="Ko-fi" /></a>
 
