@@ -4,9 +4,7 @@
 
 <p align="center">
   <a href="https://zune-lab.github.io/zune-portfolio/"><img src="assets/b-portfolio.svg" height="38" alt="Portfolio" /></a>
-  <a href="https://www.facebook.com/zuongnguyn06"><img src="assets/b-facebook.svg" height="38" alt="Facebook" /></a>
   <a href="https://x.com/Zunne06"><img src="assets/b-x.svg" height="38" alt="X" /></a>
-  <a href="https://zalo.me/84909840611"><img src="assets/b-zalo.svg" height="38" alt="Zalo" /></a>
 </p>
 
 <img src="assets/h-log.svg" height="32" alt="Quest log" />
