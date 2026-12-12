@@ -1,6 +1,6 @@
-<img src="assets/saigon-v5.svg" width="100%" alt="Zune, web developer, Saigon pixel art" />
+<img src="assets/saigon-v7.svg" width="100%" alt="Zune, web developer, Saigon pixel art" />
 
-<img src="assets/dialog-v2.svg" width="100%" alt="Hi there! I’m Vuong Nguyen. I love pixel art and tiny things that are fun to click." />
+<img src="assets/dialog-v3.svg" width="100%" alt="Hi there! I’m Vuong Nguyen. I love pixel art and tiny things that are fun to click." />
 
 <p align="center">
   <a href="https://zune-lab.github.io/zune-portfolio/"><img src="assets/b-portfolio.svg" height="38" alt="Portfolio" /></a>
@@ -9,15 +9,15 @@
 
 <img src="assets/h-log.svg" height="32" alt="Quest log" />
 
-<img src="assets/questlog.svg" width="100%" alt="Studying IT at Saigon University. Building Clippy Bot. Tinkering with Web Audio and cursor swarms. Ask me about web apps, pixel art and music games." />
+<img src="assets/questlog-v2.svg" width="100%" alt="Studying IT at Saigon University. Building Clippy Bot. Tinkering with Web Audio and cursor swarms. Ask me about web apps, pixel art and music games." />
 
 <img src="assets/h-quests.svg" height="32" alt="Projects" />
 
 <p align="center">
-  <a href="https://github.com/Zune-lab/clippy-bot"><img src="assets/clippy-v2.svg" width="49%" alt="Clippy Bot: desktop calendar assistant" /></a>
-  <a href="https://github.com/Zune-lab/hem-beat"><img src="assets/hembeat-v2.svg" width="49%" alt="Hem Beat: beat-making game" /></a>
-  <a href="https://github.com/Zune-lab/cursor"><img src="assets/cursors-v2.svg" width="49%" alt="Swarm Cursors: cursor effect" /></a>
-  <a href="https://github.com/Zune-lab/zune-portfolio"><img src="assets/portfolio-v2.svg" width="49%" alt="zune.dev: portfolio" /></a>
+  <a href="https://github.com/Zune-lab/clippy-bot"><img src="assets/clippy-v3.svg" width="49%" alt="Clippy Bot: desktop calendar assistant" /></a>
+  <a href="https://github.com/Zune-lab/hem-beat"><img src="assets/hembeat-v3.svg" width="49%" alt="Hem Beat: beat-making game" /></a>
+  <a href="https://github.com/Zune-lab/cursor"><img src="assets/cursors-v3.svg" width="49%" alt="Swarm Cursors: cursor effect" /></a>
+  <a href="https://github.com/Zune-lab/zune-portfolio"><img src="assets/portfolio-v3.svg" width="49%" alt="zune.dev: portfolio" /></a>
 </p>
 
 <img src="assets/h-items.svg" height="32" alt="Inventory" />
@@ -44,4 +44,4 @@
 <img width="180" src="https://img.vietqr.io/image/VCB-1051099269-compact2.png?accountName=NGUYEN%20HAI%20VUONG&addInfo=Support%20Zune%20Lab" alt="VietQR code" />
 </details>
 
-<img src="assets/footer-v2.svg" width="100%" alt="Thanks for visiting. See you around!" />
+<img src="assets/footer-v3.svg" width="100%" alt="Thanks for visiting. See you around!" />
