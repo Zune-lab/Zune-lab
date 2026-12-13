@@ -5,6 +5,19 @@
 <p align="center">
   <a href="https://zune-lab.github.io/zune-portfolio/"><img src="assets/b-portfolio.svg" height="38" alt="Portfolio" /></a>
   <a href="https://x.com/Zunne06"><img src="assets/b-x.svg" height="38" alt="X" /></a>
+
+<p align="center">
+  <img src="assets/badge-open.svg" alt="Open to Frontend / Web Intern" />
+</p>
+
+<p align="center">
+  <img src="assets/badge-school.svg" alt="Saigon University, IT, Year 3" />
+</p>
+
+<p align="center">
+  <a href="mailto:ban@gmail.com"><img src="assets/badge-email.svg" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/ten-linkedin"><img src="assets/badge-linkedin.svg" alt="LinkedIn" /></a>
+</p>
 </p>
 
 <img src="assets/h-log.svg" height="32" alt="Quest log" />
@@ -18,6 +31,7 @@
   <a href="https://github.com/Zune-lab/hem-beat"><img src="assets/hembeat-v4.svg" width="49%" alt="Hem Beat: beat-making game" /></a>
   <a href="https://github.com/Zune-lab/cursor"><img src="assets/cursors-v4.svg" width="49%" alt="Swarm Cursors: cursor effect" /></a>
   <a href="https://github.com/Zune-lab/zune-portfolio"><img src="assets/portfolio-v4.svg" width="49%" alt="zune.dev: portfolio" /></a>
+
 </p>
 
 <img src="assets/h-items.svg" height="32" alt="Inventory" />
@@ -33,15 +47,5 @@
 <img src="assets/h-xp.svg" height="32" alt="Contribution map" />
 
 <img src="https://raw.githubusercontent.com/Zune-lab/Zune-lab/output/snake-pixel.svg" width="100%" alt="Snake eating my contribution graph" />
-
-<img src="assets/h-support.svg" height="32" alt="Support" />
-
-<a href="https://ko-fi.com/TEN_BAN_DAT"><img src="assets/kofi.svg" height="44" alt="Ko-fi" /></a>
-
-<details>
-<summary>Bank transfer via VietQR</summary>
-<br />
-<img width="180" src="https://img.vietqr.io/image/VCB-1051099269-compact2.png?accountName=NGUYEN%20HAI%20VUONG&addInfo=Support%20Zune%20Lab" alt="VietQR code" />
-</details>
 
 <img src="assets/footer-v4.svg" width="100%" alt="Thanks for visiting. See you around!" />
