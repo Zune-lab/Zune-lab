@@ -16,7 +16,6 @@
 
 <p align="center">
   <a href="mailto:ban@gmail.com"><img src="assets/badge-email.svg" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/ten-linkedin"><img src="assets/badge-linkedin.svg" alt="LinkedIn" /></a>
 </p>
 </p>
 
@@ -36,7 +35,7 @@
 
 <img src="assets/h-items.svg" height="32" alt="Inventory" />
 
-<img src="assets/inventory.svg" width="100%" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, Tailwind, Figma" />
+<img src="assets/inventory-web.svg" width="100%" alt="Web technologies: HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, Tailwind, Supabase, Vite, Electron and more" />
 
 <img src="assets/h-playing.svg" height="32" alt="Now playing" />
 
