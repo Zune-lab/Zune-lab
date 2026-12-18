@@ -1,4 +1,4 @@
-<img src="assets/saigon-v8.svg" width="100%" alt="Zune, web developer, Saigon pixel art" />
+<img src="https://raw.githubusercontent.com/Zune-lab/Zune-lab/banner/saigon.svg" width="100%" alt="Zune, web developer, Saigon pixel art" />
 
 <img src="assets/dialog-v2.svg" width="100%" alt="Hi there! I’m Vuong Nguyen. I love pixel art and tiny things that are fun to click." />
 

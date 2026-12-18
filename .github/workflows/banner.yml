@@ -1,0 +1,33 @@
+name: Banner theo giờ Việt Nam
+on:
+  schedule:
+    # 05:00, 07:00, 17:00, 19:00 giờ Việt Nam (UTC+7)
+    - cron: "0 22,0,10,12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["assets/saigon-*.svg", ".github/workflows/banner.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  banner:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Chọn banner và đẩy lên nhánh banner
+        run: |
+          h=$((10#$(TZ=Asia/Ho_Chi_Minh date +%H)))
+          if   [ $h -ge 5 ]  && [ $h -lt 7 ];  then t=dawn
+          elif [ $h -ge 7 ]  && [ $h -lt 17 ]; then t=day
+          elif [ $h -ge 17 ] && [ $h -lt 19 ]; then t=sunset
+          else t=night; fi
+          mkdir /tmp/b && cp "assets/saigon-$t.svg" /tmp/b/saigon.svg
+          cd /tmp/b
+          git init -q -b banner
+          git config user.name "${{ github.repository_owner }}"
+          git config user.email "${{ github.repository_owner_id }}+${{ github.repository_owner }}@users.noreply.github.com"
+          git add saigon.svg
+          git commit -qm "banner: $t"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" banner
